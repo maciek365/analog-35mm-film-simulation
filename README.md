@@ -4,7 +4,11 @@
 
 Free, open film simulation looks for photographers who love the analog feel. Warm Kodak Gold, soft Portra, green-cyan Superia, gritty Tri-X pushed to 3200, East German ORWO and faded 1970s prints. One click, real grain, no subscription.
 
-<!-- TODO: add before / after images here (landscape or street, no portraits without consent) -->
+![Kodak Tri-X 3200 on a street, original on the left](examples/tri-x-3200-street.jpg)
+
+![Faded 70s Color on mountains, original on the left](examples/faded-70s-mountains.jpg)
+
+More in [examples](examples/).
 
 ## What you get
 
