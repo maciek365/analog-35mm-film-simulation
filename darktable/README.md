@@ -1,6 +1,6 @@
 # darktable styles
 
-17 film simulation styles for darktable. Standard modules only, no LUTs, no external files.
+20 film simulation styles for darktable. Standard modules only, no LUTs, no external files.
 
 ## Install
 
@@ -31,6 +31,7 @@ Tips:
 
 | Style | Look |
 |---|---|
+| Kodak Ektar 100 | very saturated, vivid colour, strong contrast, ultra-fine grain |
 | Kodak Gold 200 | warm golden tones, rich yellows and reds, punchy contrast, visible grain |
 | Kodak Portra 400 | soft natural tones, gentle contrast, muted greens, warm skin, fine grain |
 | Fuji Superia 400 | cool green-cyan shadows, punchy colour, crisp contrast, visible grain |
@@ -57,7 +58,9 @@ Tips:
 
 | Style | Look |
 |---|---|
-| Faded Print | 1970s print look: lifted matte blacks, soft contrast, paper-white highlights, light grain |
+| Faded 70s Color | 1970s colour print: warm yellow-orange cast, lifted matte blacks, soft contrast, muted colour, visible grain |
+| Faded 80s Color | 1980s colour print: magenta-warm highlights, teal shadows, lifted blacks, softer saturation, visible grain |
+| Faded Print | black and white 1970s print: lifted matte blacks, soft contrast, paper-white highlights, light grain |
 
 ## What is inside
 

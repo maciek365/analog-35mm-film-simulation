@@ -8,12 +8,13 @@ Free, open film simulation looks for photographers who love the analog feel. War
 
 ## What you get
 
-17 film looks, ready to use.
+20 film looks, ready to use.
 
 **Colour film**
 
 | Film | Look |
 |---|---|
+| **Kodak Ektar 100** | very saturated, vivid colour, strong contrast, ultra-fine grain |
 | **Kodak Gold 200** | warm golden tones, rich yellows and reds, punchy contrast |
 | **Kodak Portra 400** | soft natural tones, gentle contrast, muted greens, warm skin |
 | **Fuji Superia 400** | cool green-cyan shadows, punchy colour, crisp contrast |
@@ -28,7 +29,13 @@ Free, open film simulation looks for photographers who love the analog feel. War
 | **Foma Fomapan** | 100 and 400 |
 | **ORWO** | NP20, NP27 and N74 plus |
 
-**Retro print:** Faded Print (lifted matte blacks, soft 70s paper look).
+**Retro prints**
+
+| Look | Description |
+|---|---|
+| **Faded 70s Color** | warm yellow-orange cast, lifted matte blacks, muted colour |
+| **Faded 80s Color** | magenta-warm highlights, teal shadows, softer saturation |
+| **Faded Print** | black and white, lifted matte blacks, soft paper look |
 
 Every look is built to feel like film, not like a filter: believable contrast, colour casts the way film does them, and grain that grows with the speed. Pushed Tri-X is hard and gritty. T-Max is smooth and clean. Portra is calm. Superia is a bit wild.
 
@@ -36,7 +43,7 @@ Every look is built to feel like film, not like a filter: believable contrast, c
 
 | Tool | Status | Where |
 |---|---|---|
-| **darktable** | ready, 17 styles | [`darktable/`](darktable/) |
+| **darktable** | ready, 20 styles | [`darktable/`](darktable/) |
 | LUTs (`.cube`) | idea, not built yet | - |
 
 More tools can land as their own folders next to `darktable/`.
@@ -53,7 +60,7 @@ Full guide, tips and the list of modules used: [darktable/README.md](darktable/R
 
 Planned, not built yet. Ideas welcome:
 
-- More colour stocks: Kodak Ektar, Kodachrome-style slide, Fuji colour negatives, faded 70s and 80s colour
+- More colour stocks: Kodachrome-style slide, more Fuji colour negatives, cross-process
 - CineStill-style halation, Polaroid and disposable-camera looks
 - Matching `.cube` LUTs for other editors
 

@@ -23,7 +23,7 @@ What makes it different:
 
 ## GitHub "About" (max about 350 characters)
 
-> Free 35mm film simulation looks for darktable: Kodak Gold, Portra, Fuji Superia, Tri-X (400 to 3200 push), T-Max, HP5, Fomapan, ORWO and faded 70s prints. Real grain, film colour. Standard modules, no LUTs.
+> Free 35mm film simulation looks for darktable: Kodak Ektar, Gold, Portra, Fuji Superia, Tri-X (400 to 3200 push), T-Max, HP5, Fomapan, ORWO and faded 70s/80s prints. Real grain, film colour. Standard modules, no LUTs.
 
 Shorter (about 160 characters):
 
@@ -39,7 +39,7 @@ Analog 35mm Film Simulation is a free collection of film looks for darktable. It
 
 Digital files are clean. Film is not, and that is the charm. Analog 35mm Film Simulation brings the things people love about film into darktable: colour that leans warm or cool the way real stocks do, blacks that are either deep or matte, and grain that grows with the speed of the film.
 
-The collection covers colour negative (Kodak Gold 200, Portra 400, Fuji Superia 400), classic black-and-white (Tri-X from 400 to a 3200 push, T-Max, HP5 Plus, Fomapan, ORWO) and a faded 1970s print. Every style uses standard darktable modules, so you can see exactly what it does and adjust it for your own photos.
+The collection covers colour negative (Kodak Ektar 100, Gold 200, Portra 400, Fuji Superia 400), classic black-and-white (Tri-X from 400 to a 3200 push, T-Max, HP5 Plus, Fomapan, ORWO) and faded 1970s and 1980s prints. Every style uses standard darktable modules, so you can see exactly what it does and adjust it for your own photos.
 
 Free, public domain (CC0), no subscription. The looks are inspired by film and tuned by eye. They are starting points, not exact copies.
 
@@ -47,11 +47,11 @@ Free, public domain (CC0), no subscription. The looks are inspired by film and t
 
 ### pixls.us forum (darktable community)
 
-Title: **Film simulation styles for darktable: Gold 200, Portra 400, Superia 400, Tri-X push and more (free, CC0)**
+Title: **Film simulation styles for darktable: Ektar, Gold 200, Portra 400, Superia 400, Tri-X push and more (free, CC0)**
 
 > Hi all, I made a set of film simulation styles for darktable and released them under CC0.
 >
-> Colour: Kodak Gold 200, Portra 400, Fuji Superia 400. Black and white: Tri-X 400/800/1600/3200 (pushed), T-Max, HP5 Plus, Fomapan, ORWO NP20/NP27/N74 plus, plus a faded 70s print.
+> Colour: Kodak Ektar 100, Gold 200, Portra 400, Fuji Superia 400, plus faded 70s and 80s colour prints. Black and white: Tri-X 400/800/1600/3200 (pushed), T-Max, HP5 Plus, Fomapan, ORWO NP20/NP27/N74 plus, plus a faded B&W print.
 >
 > They use sigmoid, color balance rgb and grain (plus rgb primaries and monochrome for the B&W ones), no LUTs. The B&W conversion is based on the Fujifilm styles by jssfr.de.
 >
@@ -84,7 +84,7 @@ Title: **I made free film simulation styles for darktable (Gold, Portra, Superia
 
 First release (v0.1.0):
 
-- 17 styles: 3 colour (Gold 200, Portra 400, Superia 400), 13 black and white (Tri-X, T-Max, HP5, Fomapan, ORWO), 1 retro (Faded Print)
+- 20 styles: 4 colour (Ektar 100, Gold 200, Portra 400, Superia 400), 13 black and white (Tri-X, T-Max, HP5, Fomapan, ORWO), 3 retro (Faded 70s Color, Faded 80s Color, Faded Print)
 - Tested on darktable 5.6.2 with Canon CR2
 
 ## Wording rules
