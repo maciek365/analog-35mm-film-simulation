@@ -7,7 +7,9 @@
 1. Download the `.dtstyle` files from `styles/color-film/`, `styles/bw-film/` and `styles/retro/`.
 2. In darktable open **lighttable** and expand the **styles** panel on the right.
 3. Click **import...**, select the files and open them. Repeat for each folder.
-4. The styles appear in the folders **Color Film**, **B&W Film** and **Retro**.
+4. All styles appear in one folder, **Analog 35mm**, with the subfolders **Color Film**, **B&W Film** and **Retro**.
+
+Updating from an earlier version? The styles used to sit in the top-level folders **Color Film**, **B&W Film** and **Retro**. Importing the new files adds them under **Analog 35mm**, so delete the old ones in the styles panel first (select them and click **delete**), otherwise you will see every style twice.
 
 ## Use
 
