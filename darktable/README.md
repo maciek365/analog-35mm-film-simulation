@@ -1,29 +1,39 @@
 # darktable styles
 
-14 film simulation styles for darktable. Standard modules only, no LUTs, no external files.
+17 film simulation styles for darktable. Standard modules only, no LUTs, no external files.
 
 ## Install
 
-1. Download the `.dtstyle` files from `styles/bw-film/` and `styles/retro/`.
+1. Download the `.dtstyle` files from `styles/color-film/`, `styles/bw-film/` and `styles/retro/`.
 2. In darktable open **lighttable** and expand the **styles** panel on the right.
 3. Click **import...**, select the files and open them. Repeat for each folder.
-4. The styles appear in the folders **B&W Film** and **Retro**.
+4. The styles appear in the folders **Color Film**, **B&W Film** and **Retro**.
 
 ## Use
 
 1. Open a RAW file in **darkroom** and do the basics first: exposure, white balance and your usual tone mapper.
 2. Click the three-circles icon in the bottom bar and pick a style (hover for a live preview), or select images in lighttable and double-click a style.
-3. Fine-tune afterwards. The two knobs that matter most:
+3. Fine-tune afterwards. The knobs that matter most:
    - **sigmoid → contrast** for the overall punch,
+   - **color balance rgb** for colour casts and saturation (colour styles),
    - **grain → strength** and **coarseness** for the film texture.
 
 Tips:
 
 - A style appends to the history instead of replacing everything. When you switch between styles, click the history entry just before the first style, then apply the new one. Compress the history stack when you are happy.
 - The styles switch the tone mapper to **sigmoid** and turn off filmic rgb, AgX and base curve.
-- The **grain** module is not part of other style packs. If you switch to a colour style afterwards, turn grain off by hand.
+- Colour styles switch off the black-and-white conversion, so you can go from a B&W style to a colour one and back.
+- Set white balance first. Colour casts in these styles sit on top of your white balance, so a wrong white balance shifts the whole look.
 
 ## Styles
+
+**Color Film**
+
+| Style | Look |
+|---|---|
+| Kodak Gold 200 | warm golden tones, rich yellows and reds, punchy contrast, visible grain |
+| Kodak Portra 400 | soft natural tones, gentle contrast, muted greens, warm skin, fine grain |
+| Fuji Superia 400 | cool green-cyan shadows, punchy colour, crisp contrast, visible grain |
 
 **B&W Film**
 
@@ -51,10 +61,11 @@ Tips:
 
 ## What is inside
 
-Each style uses standard darktable modules: **rgb primaries** and **monochrome** for the black-and-white conversion, **color contrast**, **sigmoid** for the tone curve and **grain** for the texture. The styles differ in sigmoid contrast, black and white points and grain size and strength.
+- **Black and white styles:** **rgb primaries** and **monochrome** for the conversion, **color contrast**, **sigmoid** for the tone curve and **grain** for the texture. They differ in sigmoid contrast, black and white points and grain size and strength.
+- **Colour styles:** **sigmoid** for the tone curve, **color balance rgb** for warm or cool casts in shadows, midtones and highlights plus saturation, and **grain**.
 
-The black-and-white conversion is based on the Monochrome style from the Fujifilm styles by jssfr.de (CC0), with the tone curve and grain changed.
+The black-and-white conversion is based on the Monochrome style from the Fujifilm styles by jssfr.de (CC0), with the tone curve and grain changed. The colour styles use the same style skeleton, with the colour grading rebuilt.
 
 ## Compatibility
 
-Developed and tested on **darktable 5.6.2** with Canon CR2 RAW files on Windows. Other versions and cameras are untested. The styles need modules that exist in current darktable (sigmoid, rgb primaries, grain). On older versions you may see module version warnings.
+Developed and tested on **darktable 5.6.2** with Canon CR2 RAW files on Windows. Other versions and cameras are untested. The styles need modules that exist in current darktable (sigmoid, color balance rgb, grain). On older versions you may see module version warnings.

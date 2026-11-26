@@ -1,14 +1,24 @@
 # Analog 35mm Film Simulation
 
-**Shoot digital. Get the blacks, the grain and the mood of 35mm film.**
+**Shoot digital. Get the colour, the grain and the mood of 35mm film.**
 
-Free, open film simulation looks for photographers who love the analog feel: gritty Tri-X pushed to 3200, clean T-Max, soft Fomapan, East German ORWO and faded 1970s prints. One click, real grain, no subscription.
+Free, open film simulation looks for photographers who love the analog feel. Warm Kodak Gold, soft Portra, green-cyan Superia, gritty Tri-X pushed to 3200, East German ORWO and faded 1970s prints. One click, real grain, no subscription.
 
 <!-- TODO: add before / after images here (landscape or street, no portraits without consent) -->
 
 ## What you get
 
-Black-and-white film stocks, ready to use, plus retro prints:
+17 film looks, ready to use.
+
+**Colour film**
+
+| Film | Look |
+|---|---|
+| **Kodak Gold 200** | warm golden tones, rich yellows and reds, punchy contrast |
+| **Kodak Portra 400** | soft natural tones, gentle contrast, muted greens, warm skin |
+| **Fuji Superia 400** | cool green-cyan shadows, punchy colour, crisp contrast |
+
+**Black and white film**
 
 | Film | Looks |
 |---|---|
@@ -17,15 +27,16 @@ Black-and-white film stocks, ready to use, plus retro prints:
 | **Ilford HP5 Plus** | 400 |
 | **Foma Fomapan** | 100 and 400 |
 | **ORWO** | NP20, NP27 and N74 plus |
-| **Retro print** | Faded Print (lifted matte blacks, soft 70s paper look) |
 
-Every look is built to feel like film, not like a filter: deep or matte blacks, believable contrast and grain that grows with the push. Pushed Tri-X is hard and gritty. T-Max is smooth and clean. Fomapan is soft and a bit flat, the way it should be.
+**Retro print:** Faded Print (lifted matte blacks, soft 70s paper look).
+
+Every look is built to feel like film, not like a filter: believable contrast, colour casts the way film does them, and grain that grows with the speed. Pushed Tri-X is hard and gritty. T-Max is smooth and clean. Portra is calm. Superia is a bit wild.
 
 ## Pick your tool
 
 | Tool | Status | Where |
 |---|---|---|
-| **darktable** | ready, 14 styles | [`darktable/`](darktable/) |
+| **darktable** | ready, 17 styles | [`darktable/`](darktable/) |
 | LUTs (`.cube`) | idea, not built yet | - |
 
 More tools can land as their own folders next to `darktable/`.
@@ -42,7 +53,7 @@ Full guide, tips and the list of modules used: [darktable/README.md](darktable/R
 
 Planned, not built yet. Ideas welcome:
 
-- Colour film: Kodak Gold 200, Portra 400, Fuji Superia 400, faded 70s and 80s colour
+- More colour stocks: Kodak Ektar, Kodachrome-style slide, Fuji colour negatives, faded 70s and 80s colour
 - CineStill-style halation, Polaroid and disposable-camera looks
 - Matching `.cube` LUTs for other editors
 
@@ -61,4 +72,4 @@ Found a bug, have a film stock you want to see, or want to port the looks to ano
 
 ## Trademarks
 
-Kodak, Tri-X, T-Max, Ilford, HP5, Foma, Fomapan, ORWO and other film names are trademarks of their respective owners. This project is not affiliated with, endorsed by or sponsored by them. The names are used only to describe the look that the styles aim for.
+Kodak, Portra, Gold, Tri-X, T-Max, Fuji, Superia, Ilford, HP5, Foma, Fomapan, ORWO and other film names are trademarks of their respective owners. This project is not affiliated with, endorsed by or sponsored by them. The names are used only to describe the look that the styles aim for.
