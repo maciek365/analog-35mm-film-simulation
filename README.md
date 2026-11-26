@@ -8,7 +8,7 @@ Free, open film simulation looks for photographers who love the analog feel. War
 
 ## What you get
 
-20 film looks, ready to use.
+21 film looks, ready to use.
 
 **Colour film**
 
@@ -25,7 +25,7 @@ Free, open film simulation looks for photographers who love the analog feel. War
 |---|---|
 | **Kodak Tri-X** | 400, 800, 1600 and 3200 (a one, two and three stop push) |
 | **Kodak T-Max** | 100, 400 and 3200 |
-| **Ilford HP5 Plus** | 400 |
+| **Ilford HP5 Plus** | 400 and 3200 (a three stop push) |
 | **Foma Fomapan** | 100 and 400 |
 | **ORWO** | NP20, NP27 and N74 plus |
 
@@ -43,7 +43,7 @@ Every look is built to feel like film, not like a filter: believable contrast, c
 
 | Tool | Status | Where |
 |---|---|---|
-| **darktable** | ready, 20 styles | [`darktable/`](darktable/) |
+| **darktable** | ready, 21 styles | [`darktable/`](darktable/) |
 | LUTs (`.cube`) | idea, not built yet | - |
 
 More tools can land as their own folders next to `darktable/`.

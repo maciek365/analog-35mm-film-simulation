@@ -1,6 +1,6 @@
 # darktable styles
 
-20 film simulation styles for darktable. Standard modules only, no LUTs, no external files.
+21 film simulation styles for darktable. Standard modules only, no LUTs, no external files.
 
 ## Install
 
@@ -48,6 +48,7 @@ Tips:
 | Kodak T-Max 400 | fine grain for its speed, crisp tonality |
 | Kodak T-Max 3200 | strong contrast, smoother grain than pushed Tri-X, slightly open shadows |
 | Ilford HP5 Plus 400 | classic wide-latitude tonality, softer than Tri-X, open shadows |
+| Ilford HP5 Plus 3200 | pushed three stops, strong but forgiving contrast, open shadows, pronounced grain |
 | Foma Fomapan 100 | soft, slightly flat classic tonality, gentle blacks, light grain |
 | Foma Fomapan 400 | soft classic tonality, medium-coarse grain |
 | ORWO NP20 | crisp, contrasty, fine grain |
