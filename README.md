@@ -1,69 +1,59 @@
-# Film Reportage styles for darktable
+# Analog 35mm Film Simulation
 
-Black-and-white **reportage film looks** for darktable: Kodak Tri-X from box speed up to a hard 3200 push, T-Max, Ilford HP5 Plus, Fomapan, ORWO and a faded 1970s print.
+**Shoot digital. Get the blacks, the grain and the mood of 35mm film.**
 
-Reportage film is about deep blacks, punchy midtones and grain you can feel. Pushed film is a different animal - more contrast, crushed shadows, coarser grain. These styles give you that range as one-click starting points. Standard darktable modules only, no LUTs, no external files.
+Free, open film simulation looks for photographers who love the analog feel: gritty Tri-X pushed to 3200, clean T-Max, soft Fomapan, East German ORWO and faded 1970s prints. One click, real grain, no subscription.
 
-## Styles
+<!-- TODO: add before / after images here (landscape or street, no portraits without consent) -->
 
-All styles are **inspired looks**, not measured profiles or exact reproductions. They were tuned by eye, so treat them as starting points and adjust to taste.
+## What you get
 
-**B&W Film**
+Black-and-white film stocks, ready to use, plus retro prints:
 
-| Style | Look |
+| Film | Looks |
 |---|---|
-| Kodak Tri-X 400 | box speed, moderate contrast, fine grain |
-| Kodak Tri-X 800 | pushed one stop, firmer contrast |
-| Kodak Tri-X 1600 | pushed two stops, strong contrast |
-| Kodak Tri-X 3200 | pushed three stops, hard contrast, deep blacks, coarse grain |
-| Kodak T-Max 100 | very fine grain, clean sharp tonality |
-| Kodak T-Max 400 | fine grain for its speed, crisp tonality |
-| Kodak T-Max 3200 | strong contrast, smoother grain than pushed Tri-X, slightly open shadows |
-| Ilford HP5 Plus 400 | classic wide-latitude reportage tonality, softer than Tri-X, open shadows |
-| Foma Fomapan 100 | soft, slightly flat classic tonality, gentle blacks, light grain |
-| Foma Fomapan 400 | soft classic tonality, medium-coarse grain |
-| ORWO NP20 | crisp, contrasty, fine grain |
-| ORWO NP27 | gritty East German press look, firm contrast, coarse grain |
-| ORWO N74 plus | modern, softer contrast, tighter grain |
+| **Kodak Tri-X** | 400, 800, 1600 and 3200 (a one, two and three stop push) |
+| **Kodak T-Max** | 100, 400 and 3200 |
+| **Ilford HP5 Plus** | 400 |
+| **Foma Fomapan** | 100 and 400 |
+| **ORWO** | NP20, NP27 and N74 plus |
+| **Retro print** | Faded Print (lifted matte blacks, soft 70s paper look) |
 
-**Retro**
+Every look is built to feel like film, not like a filter: deep or matte blacks, believable contrast and grain that grows with the push. Pushed Tri-X is hard and gritty. T-Max is smooth and clean. Fomapan is soft and a bit flat, the way it should be.
 
-| Style | Look |
-|---|---|
-| Faded Print | 1970s print look: lifted matte blacks, soft contrast, paper-white highlights, light grain |
+## Pick your tool
 
-## Install
+| Tool | Status | Where |
+|---|---|---|
+| **darktable** | ready, 14 styles | [`darktable/`](darktable/) |
+| LUTs (`.cube`) | idea, not built yet | - |
 
-1. Download the `.dtstyle` files from `styles/` (the folders `bw-film` and `retro`).
-2. In darktable open **lighttable** and expand the **styles** panel on the right.
-3. Click **import...**, select the files and open them. Repeat for each folder.
-4. The styles appear in the folders **B&W Film** and **Retro**.
+More tools can land as their own folders next to `darktable/`.
 
-## Use
+## Quick start (darktable)
 
-1. Open a RAW file in **darkroom** and do the basics first: exposure, white balance and your usual tone mapper.
-2. Click the three-circles icon in the bottom bar and pick a style (hover for a live preview), or select images in lighttable and double-click a style.
-3. Fine-tune afterwards. The two knobs that matter most:
-   - **sigmoid → contrast** for the overall punch,
-   - **grain → strength** and **coarseness** for the film texture.
+1. Download the `.dtstyle` files from [`darktable/styles/`](darktable/styles/).
+2. In darktable open **lighttable**, expand **styles**, click **import...**, select the files and open them.
+3. Open a RAW in **darkroom**, set exposure and white balance, then pick a style from the three-circles icon in the bottom bar.
 
-Tips:
+Full guide, tips and the list of modules used: [darktable/README.md](darktable/README.md).
 
-- A style appends to the history instead of replacing everything. When you switch between styles, click the history entry just before the first style, then apply the new one. Compress the history stack when you are happy.
-- The styles switch the tone mapper to **sigmoid** and turn off filmic rgb, AgX and base curve.
-- The **grain** module is not part of other style packs. If you switch to a colour style afterwards, turn grain off by hand.
+## Roadmap
 
-## What is inside
+Planned, not built yet. Ideas welcome:
 
-Each style uses standard darktable modules: **rgb primaries** and **monochrome** for the black-and-white conversion, **color contrast**, **sigmoid** for the tone curve and **grain** for the texture. The styles differ in sigmoid contrast, black and white points and grain size and strength.
+- Colour film: Kodak Gold 200, Portra 400, Fuji Superia 400, faded 70s and 80s colour
+- CineStill-style halation, Polaroid and disposable-camera looks
+- Matching `.cube` LUTs for other editors
 
-The black-and-white conversion is based on the Monochrome style from the Fujifilm styles by jssfr.de (CC0), with the tone curve and grain changed.
+## Honest notes
 
-## Compatibility
+- These are **inspired looks**, tuned by eye. They are not measured profiles or exact copies of any film.
+- Developed and tested on darktable 5.6.2 with Canon CR2 files on Windows. Other versions and cameras are untested. If something looks off on your camera, open an issue and mention your version.
 
-Developed and tested on **darktable 5.6.2** with Canon CR2 RAW files on Windows. Other versions and cameras are untested. The styles need modules that exist in current darktable (sigmoid, rgb primaries, grain). On older versions you may see module version warnings.
+## Contributing
 
-If something looks wrong on your camera, please open an issue and mention your darktable version.
+Found a bug, have a film stock you want to see, or want to port the looks to another editor? Open an issue or a pull request.
 
 ## License
 
