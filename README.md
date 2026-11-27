@@ -79,7 +79,9 @@ Found a bug, have a film stock you want to see, or want to port the looks to ano
 
 ## License
 
-[CC0 1.0](LICENSE) - public domain. Use, change and share freely, no attribution needed.
+The styles and the documentation: [CC0 1.0](LICENSE) - public domain. Use, change and share freely, no attribution needed.
+
+The photos in [`examples/`](examples) are **not** under CC0. They are by Maciek, all rights reserved (see [`examples/LICENSE.md`](examples/LICENSE.md)).
 
 ## Trademarks
 
