@@ -2,6 +2,8 @@
 
 **Shoot digital. Get the colour, the grain and the mood of 35mm film.**
 
+**No darktable? Try the looks on your phone, free: [analog35mm.com](https://analog35mm.com/)**
+
 Free, open film simulation looks for photographers who love the analog feel. Warm Kodak Gold, soft Portra, green-cyan Superia, gritty Tri-X pushed to 3200, East German ORWO and faded 1970s prints. One click, real grain, no subscription.
 
 ![Kodak Tri-X 3200 on a street, original on the left](examples/tri-x-3200-street.jpg)
@@ -9,6 +11,20 @@ Free, open film simulation looks for photographers who love the analog feel. War
 ![Faded 70s Color on mountains, original on the left](examples/faded-70s-mountains.jpg)
 
 More in [examples](examples/).
+
+## Now also in your pocket: the free app
+
+The film looks from this project power **[analog35mm.com](https://analog35mm.com/)**, a free web app that turns your phone into a film camera. Pick a film, take a photo (or choose one you already have) and a moment later you get a print with real grain and a white border, plus the strip of negatives. No account, no store, no subscription. Add it to your home screen and it works like any other app.
+
+Start with **Kodak Tri-X pushed to 3200**, **Kodachrome 64** and **Fujifilm Superia 400**. More films are coming from this project.
+
+| Gritty Tri-X 3200 | Warm Kodachrome 64 | Everyday Superia 400 |
+|---|---|---|
+| ![Tri-X 3200 in the app: a stormy mountain print and the strip of negatives](examples/app/app-3-tri-x.png) | ![Kodachrome 64 in the app: a sunny street print and the strip of negatives](examples/app/app-2-kodachrome.png) | ![Superia 400 in the app: a colourful old-town square print and the strip of negatives](examples/app/app-1-superia.png) |
+
+**[Open the app](https://analog35mm.com/app/)** · **[Install it on your phone](https://analog35mm.com/app/#install)** · [Polski](https://analog35mm.com/pl/)
+
+On a computer you can upload your own photos, or scan the QR code on [analog35mm.com](https://analog35mm.com/) to install the app on your phone.
 
 ## What you get
 
@@ -85,4 +101,4 @@ The photos in [`examples/`](examples) are **not** under CC0. They are by Maciek,
 
 ## Trademarks
 
-Kodak, Portra, Gold, Tri-X, T-Max, Fuji, Superia, Ilford, HP5, Foma, Fomapan, ORWO and other film names are trademarks of their respective owners. This project is not affiliated with, endorsed by or sponsored by them. The names are used only to describe the look that the styles aim for.
+Kodak, Kodachrome, Portra, Gold, Tri-X, T-Max, Fuji, Superia, Ilford, HP5, Foma, Fomapan, ORWO and other film names are trademarks of their respective owners. This project is not affiliated with, endorsed by or sponsored by them. The names are used only to describe the look that the styles aim for.
