@@ -14,6 +14,10 @@ Each picture shows the original on the left and the style on the right, with a w
 
 ![Faded 70s Color on a mountain landscape](faded-70s-mountains.jpg)
 
+## The web app
+
+`app/` holds screenshots of the free web app [analog35mm.com](https://analog35mm.com/) (Tri-X pushed to 1600, Kodachrome 64, Superia 400), and `films/` holds the same photo in the three app films. These come from the app, not from darktable.
+
 ## Notes
 
 - The styles are made for **RAW files**. Here they were applied to finished JPEGs, which already carry their own tone curve, so the contrast looks stronger than it does on a RAW. The Faded 70s look is closest to its description on soft light (the mountains).
