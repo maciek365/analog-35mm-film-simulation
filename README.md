@@ -53,6 +53,10 @@ Pick a film, take a photo (or choose one you already have) and a moment later yo
 </tr>
 </table>
 
+On a computer the same app has a wider layout: a fan of prints, the strip of negatives with the real 35mm proportions (eight perforations to a frame, the maker's code on the edge), a column with the film boxes and an Upload button. Drop photos on the window or press Upload.
+
+<img src="examples/app/app-desktop.jpg" alt="Analog 35mm on a computer: a fan of prints, the strip of negatives and a column with the three film boxes" width="860">
+
 **[Open the app](https://analog35mm.com/app/)** · **[Install it on your phone](https://analog35mm.com/app/#install)** · [Polski](https://analog35mm.com/pl/)
 
 On a computer you can upload your own photos, or scan the QR code on [analog35mm.com](https://analog35mm.com/) to install the app on your phone.
