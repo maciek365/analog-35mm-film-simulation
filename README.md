@@ -11,9 +11,9 @@
 
 **[Open the app](https://analog35mm.com/app/)** · **[Install it on your phone](https://analog35mm.com/app/#install)** · **[Get the darktable styles](darktable/)** · [Polski](https://analog35mm.com/pl/)
 
-<img src="examples/tri-x-3200-street.jpg" alt="Kodak Tri-X pushed, original on the left, the film look on the right" width="860">
+<img src="examples/tri-x-3200-street.jpg" alt="A street in Kodak Tri-X pushed to 3200: the left panel is the original, the right panel has the style applied" width="860">
 
-<sub>Kodak Tri-X pushed to 3200 in darktable. Original on the left.</sub>
+<sub>Kodak Tri-X pushed to 3200 in darktable. Left panel: the original. Right panel: the style applied. A straight export, no other editing.</sub>
 
 </div>
 
@@ -38,7 +38,7 @@ There are two ways to use them, and both are free:
 
 ## The free app: your phone as a film camera
 
-Pick a film, take a photo (or choose one you already have) and a moment later you get a print with real grain and a white border, plus the strip of negatives. A roll holds a limited number of shots, like the real thing. No account, no store, no subscription. Add it to your home screen and it works like any other app.
+Pick a film, take a photo (or choose one you already have) and a moment later you get a print with real grain and a white border, plus the strip of negatives. No account, no store, no subscription. Add it to your home screen and it works like any other app.
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ On a computer you can upload your own photos, or scan the QR code on [analog35mm
 
 The same project, as free `.dtstyle` files. One click in the darkroom, real grain, no LUTs. Every look is built from standard darktable modules, so you can open a style and see how it works.
 
-![Faded 70s Color on mountains, original on the left](examples/faded-70s-mountains.jpg)
+![Faded 70s Color on mountains: the left panel is the original, the right panel has the style applied](examples/faded-70s-mountains.jpg)
 
 More in [examples](examples/).
 

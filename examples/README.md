@@ -1,6 +1,6 @@
 # Examples
 
-Each picture shows the original on the left and the style on the right, with a white print border. All of them are straight darktable exports of the styles in this repository, with no other editing.
+Each picture is a print with two panels: the left panel is the original and the right panel has the style applied, with a white print border. The two panels show the left and right halves of the same photo, so they do not show the same part of the scene. All of them are straight darktable exports of the styles in this repository, with no other editing.
 
 ## Kodak Tri-X 3200
 
